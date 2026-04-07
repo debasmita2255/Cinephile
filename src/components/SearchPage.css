@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+.search-page {
+  min-height: calc(100vh - 56px);
+  background: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.search-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 520px;
+  gap: 0;
+}
+
+.hero-logo {
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 6px;
+  color: #e0e0e0;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.hero-slogan {
+  font-size: 0.9rem;
+  font-weight: 300;
+  font-style: italic;
+  color: #6c6c6c;
+  letter-spacing: 0.8px;
+  margin: 0 0 2.5rem 0;
+}
+
+.search-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #111111;
+  border: 1px solid #1f1f1f;
+  padding: 0 1rem;
+  height: 48px;
+  transition: border-color 0.15s;
+}
+
+.search-bar:focus-within {
+  border-color: #333333;
+}
+
+.search-icon {
+  width: 15px;
+  height: 15px;
+  color: #444444;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 300;
+  color: #e0e0e0;
+  caret-color: #e0e0e0;
+}
+
+.search-input::placeholder {
+  color: #545454;
+}
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: #545454;
+  font-size: 0.7rem;
+  cursor: pointer;
+  padding: 0.2rem;
+  transition: color 0.15s;
+  font-family: 'IBM Plex Mono', monospace;
+}
+.clear-btn:hover { color: #e0e0e0; }
+
+.search-submit {
+  background: #e0e0e0;
+  color: #0a0a0a;
+  border: none;
+  padding: 0.75rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.search-submit:hover { opacity: 0.85; }
